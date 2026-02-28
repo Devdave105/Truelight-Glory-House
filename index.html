@@ -1,0 +1,821 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Truelight Glory House – A Trans-Generational Church</title>
+  <meta name="description" content="Truelight Glory House (TLGH) — A trans-generational church based in Owerri, Nigeria. Discipling the Nations. Disciplining the Devil." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,600&family=Jost:wght@300;400;500;600;700&family=Cinzel:wght@400;600;700;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<!-- ══════ UNDER CONSTRUCTION MODAL ══════════════════════════ -->
+<div id="uc-modal" role="dialog" aria-modal="true" aria-labelledby="uc-title-text">
+  <div class="uc-backdrop"></div>
+  <div class="uc-box">
+    <i class="fas fa-crown uc-crown"></i>
+    <h2 class="uc-title" id="uc-title-text">Under Construction</h2>
+    <p class="uc-subtitle">Something glorious is coming</p>
+    <p class="uc-text">This feature is currently being built to deliver a world-class digital ministry experience. We are preparing every detail with excellence for the Kingdom.</p>
+    <div class="uc-verse">
+      "For I know the plans I have for you, declares the Lord — plans to prosper you and not to harm you, plans to give you hope and a future."
+      <cite>— Jeremiah 29:11 (NIV)</cite>
+    </div>
+    <p class="uc-text" style="font-size:0.82rem;margin-bottom:1.5rem;">
+      Contact us at <strong style="color:var(--gold);">info.truelight9@gmail.com</strong><br>
+      or call <strong style="color:var(--gold);">+234 813 045 6427</strong>
+    </p>
+    <button class="uc-close" id="uc-close">God Bless You &nbsp;<i class="fas fa-hands-praying"></i></button>
+  </div>
+</div>
+
+<!-- ══════ LIGHTBOX ═══════════════════════════════════════════ -->
+<div id="lightbox">
+  <div class="lightbox-backdrop"></div>
+  <button class="lightbox-arrow lb-prev"><i class="fas fa-chevron-left"></i></button>
+  <div class="lightbox-inner">
+    <button class="lightbox-close"><i class="fas fa-times"></i></button>
+    <img class="lightbox-img" src="" alt="" />
+    <div class="lightbox-caption"></div>
+  </div>
+  <button class="lightbox-arrow lb-next"><i class="fas fa-chevron-right"></i></button>
+</div>
+
+<!-- ══════ BACK TO TOP ════════════════════════════════════════ -->
+<button id="back-to-top" aria-label="Back to top"><i class="fas fa-chevron-up"></i></button>
+
+<!-- ══════ NAVIGATION ════════════════════════════════════════ -->
+<nav id="navbar">
+  <div class="container">
+    <div class="nav-inner">
+      <a href="#hero" class="nav-logo">
+        <span class="nav-logo-main">TLGH</span>
+        <span class="nav-logo-sub">Truelight Glory House</span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#pastor">Pastor</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#events">Events</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#media">Media</a></li>
+        <li><a href="#prayer">Prayer</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <div class="nav-cta-group">
+        <a href="#giving" class="nav-give-btn btn-cta-trigger">Give Online</a>
+      </div>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</nav>
+
+<!-- Mobile Nav -->
+<div class="mobile-nav" id="mobileNav">
+  <div class="mobile-nav-logo">TRUELIGHT GLORY HOUSE<span>Owerri, Nigeria</span></div>
+  <div class="mobile-nav-item"><a href="#about"    class="mobile-link">About</a></div>
+  <div class="mobile-nav-item"><a href="#pastor"   class="mobile-link">Pastor</a></div>
+  <div class="mobile-nav-item"><a href="#services" class="mobile-link">Services</a></div>
+  <div class="mobile-nav-item"><a href="#events"   class="mobile-link">Events</a></div>
+  <div class="mobile-nav-item"><a href="#gallery"  class="mobile-link">Gallery</a></div>
+  <div class="mobile-nav-item"><a href="#media"    class="mobile-link">Media</a></div>
+  <div class="mobile-nav-item"><a href="#prayer"   class="mobile-link">Prayer</a></div>
+  <div class="mobile-nav-item"><a href="#contact"  class="mobile-link">Contact</a></div>
+  <a href="#giving" class="btn mobile-nav-give mobile-link btn-cta-trigger">Give Online</a>
+</div>
+
+<!-- ══════ HERO SLIDER ════════════════════════════════════════ -->
+<section id="hero">
+  <div class="hero-slider">
+    <div class="hero-slide" style="background-image:url('images/hero1.png');"></div>
+    <div class="hero-slide" style="background-image:url('images/t10.png');"></div>
+    <div class="hero-slide" style="background-image:url('images/t5.png');"></div>
+    <div class="hero-slide" style="background-image:url('images/t6.png');"></div>
+    <div class="hero-slide" style="background-image:url('images/bk1.png');"></div>
+  </div>
+  <div class="hero-particles"></div>
+  <button class="slider-arrow prev" aria-label="Previous"><i class="fas fa-chevron-left"></i></button>
+  <button class="slider-arrow next" aria-label="Next"><i class="fas fa-chevron-right"></i></button>
+
+  <div class="hero-content-wrap">
+    <div class="hero-slides-text">
+
+      <div class="hero-slide-copy">
+        <div class="hero-eyebrow">Owerri, Nigeria &nbsp;·&nbsp; Est. in Faith</div>
+        <h1 class="hero-title">TRUELIGHT<br><span class="accent">GLORY HOUSE</span></h1>
+        <p class="hero-subtitle">A Trans-Generational Church</p>
+        <p class="hero-tagline"><strong>Discipling the Nations.</strong>&nbsp;&nbsp;Disciplining the Devil.</p>
+        <div class="hero-buttons">
+          <a href="#media" class="btn btn-live"><span class="live-dot"></span>Watch Live</a>
+          <a href="#giving" class="btn btn-gold btn-cta-trigger">Give Online</a>
+          <a href="#events" class="btn btn-outline btn-cta-trigger">Year of Jubilee 2026</a>
+        </div>
+      </div>
+
+      <div class="hero-slide-copy">
+        <div class="hero-eyebrow">2026 — Year of Jubilee</div>
+        <h1 class="hero-title">RESTORATION.<br><span class="accent">FREEDOM. JOY.</span></h1>
+        <p class="hero-verse">"Proclaim liberty throughout the land to all its inhabitants."</p>
+        <p class="hero-verse-ref">— Leviticus 25:10</p>
+        <p class="hero-tagline">This is your year of supernatural turnaround</p>
+        <div class="hero-buttons">
+          <a href="#events" class="btn btn-gold btn-cta-trigger">Jubilee Events</a>
+          <a href="#prayer" class="btn btn-outline">Submit Prayer</a>
+        </div>
+      </div>
+
+      <div class="hero-slide-copy">
+        <div class="hero-eyebrow">Every Sunday · Three Services</div>
+        <h1 class="hero-title">COME<br><span class="accent">ENCOUNTER GOD</span></h1>
+        <p class="hero-verse">"Where two or three are gathered in my name, there I am with them."</p>
+        <p class="hero-verse-ref">— Matthew 18:20</p>
+        <p class="hero-tagline">7:00 AM &nbsp;·&nbsp; 8:30 AM &nbsp;·&nbsp; 10:30 AM</p>
+        <div class="hero-buttons">
+          <a href="#services" class="btn btn-gold">View Schedule</a>
+          <a href="#media" class="btn btn-live"><span class="live-dot"></span>Watch Live</a>
+        </div>
+      </div>
+
+      <div class="hero-slide-copy">
+        <div class="hero-eyebrow">World Changers Convention 2026</div>
+        <h1 class="hero-title">RAISING<br><span class="accent">KINGDOM LEADERS</span></h1>
+        <p class="hero-verse">"Go therefore and make disciples of all nations."</p>
+        <p class="hero-verse-ref">— Matthew 28:19</p>
+        <p class="hero-tagline">Equipping the saints for the work of the ministry</p>
+        <div class="hero-buttons">
+          <a href="#events" class="btn btn-gold btn-cta-trigger">Register Now</a>
+          <a href="#about" class="btn btn-outline">About TLGH</a>
+        </div>
+      </div>
+
+      <div class="hero-slide-copy">
+        <div class="hero-eyebrow">Prayer · Worship · The Word</div>
+        <h1 class="hero-title">A HOUSE<br><span class="accent">OF GLORY</span></h1>
+        <p class="hero-verse">"The glory of this present house will be greater than the glory of the former house."</p>
+        <p class="hero-verse-ref">— Haggai 2:9</p>
+        <p class="hero-tagline">Wesley Building · 289 Okigwe Road · Owerri</p>
+        <div class="hero-buttons">
+          <a href="#contact" class="btn btn-gold">Find Us</a>
+          <a href="#giving" class="btn btn-outline btn-cta-trigger">Partner With Us</a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <div class="slider-dots">
+    <button class="slider-dot" aria-label="Slide 1"></button>
+    <button class="slider-dot" aria-label="Slide 2"></button>
+    <button class="slider-dot" aria-label="Slide 3"></button>
+    <button class="slider-dot" aria-label="Slide 4"></button>
+    <button class="slider-dot" aria-label="Slide 5"></button>
+  </div>
+  <div class="hero-scroll-hint"><span>Scroll</span><div class="scroll-line"></div></div>
+</section>
+
+<!-- Jubilee Sub-banner -->
+<div class="hero-subbanner">
+  2026 — Year of Jubilee &nbsp;|&nbsp; Restoration &nbsp;·&nbsp; Freedom &nbsp;·&nbsp; Joy
+</div>
+
+<!-- ══════ PHOTO TICKER ════════════════════════════════════════
+     REAL IMAGES — Replace src URLs with your own church photos
+     when you have them. Each photo is 220×165px display size.
+═══════════════════════════════════════════════════════════════ -->
+<section id="photo-ticker" style="padding:3.5rem 0;">
+  <div class="container">
+    <div class="ticker-header fade-in">
+      <span class="section-label">Moments of Glory &nbsp;·&nbsp; Our Community &nbsp;·&nbsp; His Presence</span>
+    </div>
+  </div>
+  <div class="ticker-track-outer">
+    <div class="ticker-track" id="tickerTrack">
+
+      <!-- SET 1 — Replace these Unsplash URLs with your actual church photos -->
+      <div class="ticker-photo">
+        <img src="images/bk1.png" alt="Sunday Worship Service" loading="lazy" />
+        <div class="ticker-photo-caption">Sunday Worship</div>
+      </div>
+      <div class="ticker-photo">
+        <img src="images/tick1.png" alt="Jubilee Night" loading="lazy" />
+        <div class="ticker-photo-caption">Jubilee Night</div>
+      </div>
+      <div class="ticker-photo">
+        <img src="images/t2.png" alt="Choir Ministration" loading="lazy" />
+        <div class="ticker-photo-caption">Choir Ministration</div>
+      </div>
+      <div class="ticker-photo">
+        <img src="images/t3.png" alt="Word of God" loading="lazy" />
+        <div class="ticker-photo-caption">The Word</div>
+      </div>
+      <div class="ticker-photo">
+        <img src="images/t4.png" alt="World Changers Convention" loading="lazy" />
+        <div class="ticker-photo-caption">World Changers</div>
+      </div>
+      <div class="ticker-photo">
+        <img src="images/t5.png" alt="Youth Ministry" loading="lazy" />
+        <div class="ticker-photo-caption">Youth Ministry</div>
+      </div>
+      <div class="ticker-photo">
+        <img src="images/t6.png" alt="Couples Breakfast" loading="lazy" />
+        <div class="ticker-photo-caption">Couples Meeting</div>
+      </div>
+      <div class="ticker-photo">
+        <img src="images/t7.png" alt="Community Outreach" loading="lazy" />
+        <div class="ticker-photo-caption">Community Outreach</div>
+      </div>
+      <div class="ticker-photo">
+        <img src="images/t8.png" alt="Evening of Truth" loading="lazy" />
+        <div class="ticker-photo-caption">Evening of Truth</div>
+      </div>
+      <div class="ticker-photo">
+        <img src="images/t9.png" alt="Baptism Service" loading="lazy" />
+        <div class="ticker-photo-caption">Baptism</div>
+      </div>
+      <div class="ticker-photo">
+        <img src="images/t10.png" alt="Night Vigil" loading="lazy" />
+        <div class="ticker-photo-caption">Night Vigil</div>
+      </div>
+      <div class="ticker-photo">
+        <img src="images/t11.png" alt="Prayer Mountain" loading="lazy" />
+        <div class="ticker-photo-caption">Prayer Mountain</div>
+      </div>
+
+      <!-- SET 2 — Duplicate for seamless infinite scroll -->
+      <div class="ticker-photo">
+        <img src="images/t12.png" alt="Sunday Worship Service" loading="lazy" />
+        <div class="ticker-photo-caption">Sunday Worship</div>
+      </div>
+      <div class="ticker-photo">
+        <img src="images/t13.png" alt="Jubilee Night" loading="lazy" />
+        <div class="ticker-photo-caption">Jubilee Night</div>
+      </div>
+      <div class="ticker-photo">
+        <img src="images/t14.png" alt="Choir Ministration" loading="lazy" />
+        <div class="ticker-photo-caption">Choir Ministration</div>
+      </div>
+      <div class="ticker-photo">
+        <img src="https://images.unsplash.com/photo-1529070538774-1843cb3265df?w=440&h=330&fit=crop&q=80" alt="Word of God" loading="lazy" />
+        <div class="ticker-photo-caption">The Word</div>
+      </div>
+      <div class="ticker-photo">
+        <img src="images/t6.png" alt="World Changers Convention" loading="lazy" />
+        <div class="ticker-photo-caption">World Changers</div>
+      </div>
+      <div class="ticker-photo">
+        <img src="images/t9.png" alt="Youth Ministry" loading="lazy" />
+        <div class="ticker-photo-caption">Youth Ministry</div>
+      </div>
+      <div class="ticker-photo">
+        <img src="images/t2.png" alt="Couples Breakfast" loading="lazy" />
+        <div class="ticker-photo-caption">Couples Meeting</div>
+      </div>
+      <div class="ticker-photo">
+        <img src="images/t6.png" alt="Community Outreach" loading="lazy" />
+        <div class="ticker-photo-caption">Community Outreach</div>
+      </div>
+      <div class="ticker-photo">
+        <img src="images/t10.png" alt="Evening of Truth" loading="lazy" />
+        <div class="ticker-photo-caption">Evening of Truth</div>
+      </div>
+      <div class="ticker-photo">
+        <img src="images/t11.png" alt="Baptism Service" loading="lazy" />
+        <div class="ticker-photo-caption">Baptism</div>
+      </div>
+      <div class="ticker-photo">
+        <img src="images/t4.png" alt="Night Vigil" loading="lazy" />
+        <div class="ticker-photo-caption">Night Vigil</div>
+      </div>
+      <div class="ticker-photo">
+        <img src="images/t2.png" alt="Prayer Mountain" loading="lazy" />
+        <div class="ticker-photo-caption">Prayer Mountain</div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ══════ ABOUT ══════════════════════════════════════════════ -->
+<section id="about">
+  <div class="container">
+    <div class="about-grid">
+      <div class="about-text fade-in">
+        <span class="section-label">Who We Are</span>
+        <h2 class="section-title">A Church Built for<br><span>Every Generation</span></h2>
+        <div class="gold-line"></div>
+        <div class="about-mission">
+          <p>"A trans-generational church with a burden to disciple the nations and discipline the devil."</p>
+        </div>
+        <p>Truelight Glory House (TLGH) is a vibrant, Spirit-led community rooted in the heart of Owerri, Imo State. We are a people committed to raising covenant sons and daughters who will change the narrative of their generation through the power of God's Word.</p>
+        <p>We believe the Church must be excellent, intentional, and globally competitive — in worship, in doctrine, and in impact. From the halls of discipleship to the streets of Owerri, TLGH is a lighthouse standing tall for righteousness.</p>
+        <p>Our community impact stretches into the city. Through kingdom partnerships, we have contributed to projects including the renovation of Dan Anyiam Stadium — a testament that the Church is called to transform every sphere of society.</p>
+        <div class="about-stat-strip">
+          <div class="stat-item"><div class="stat-num">3</div><div class="stat-label">Sunday Services</div></div>
+          <div class="stat-item"><div class="stat-num">20+</div><div class="stat-label">Years of Ministry</div></div>
+          <div class="stat-item"><div class="stat-num">1</div><div class="stat-label">City Transformed</div></div>
+        </div>
+      </div>
+      <div class="about-pillars">
+        <div class="pillar-card fade-in delay-1">
+          <div class="pillar-icon"><i class="fas fa-users"></i></div>
+          <div class="pillar-title">Youth Discipleship</div>
+          <div class="pillar-text">Raising a generation grounded in the Word — empowered to lead homes, industries, and nations with godly character and kingdom vision.</div>
+        </div>
+        <div class="pillar-card fade-in delay-2">
+          <div class="pillar-icon"><i class="fas fa-home"></i></div>
+          <div class="pillar-title">Godly Families</div>
+          <div class="pillar-text">Building covenant homes where God is first — equipping couples, parents, and children to thrive in faith, love, and divine purpose.</div>
+        </div>
+        <div class="pillar-card fade-in delay-3">
+          <div class="pillar-icon"><i class="fas fa-music"></i></div>
+          <div class="pillar-title">Media &amp; Choir Excellence</div>
+          <div class="pillar-text">A choir and creative team that carries the glory of God — producing sound, content, and worship that resonates locally and globally.</div>
+        </div>
+        <div class="pillar-card fade-in delay-4">
+          <div class="pillar-icon"><i class="fas fa-globe-africa"></i></div>
+          <div class="pillar-title">Community Impact</div>
+          <div class="pillar-text">From the renovation of Dan Anyiam Stadium to social transformation — we are the light of the world, and a city on a hill cannot be hidden.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════ PASTOR ═════════════════════════════════════════════ -->
+<section id="pastor">
+  <div class="container">
+    <div class="pastor-grid">
+      <div class="pastor-photo-wrap fade-in">
+        <div class="pastor-photo-frame">
+          <!-- Replace with pastor photo: <img src="pastor-piu.jpg" alt="Pastor Ifeanyi Uwakwe" /> -->
+          <img src="images/pas.png" alt="Pastor Ifeanyi Uwakwe — Replace with real pastor photo" />
+        </div>
+        <div class="pastor-corner tl"></div>
+        <div class="pastor-corner br"></div>
+      </div>
+      <div class="fade-in delay-2">
+        <span class="section-label">Meet the Shepherd</span>
+        <h2 class="pastor-name">Pastor Ifeanyi<br>Uwakwe</h2>
+        <p class="pastor-title">Global Senior Pastor — TLGH (PIU)</p>
+        <div class="gold-line"></div>
+        <p class="pastor-bio">Pastor Ifeanyi Uwakwe, fondly known as PIU, is a man marked by divine purpose and extraordinary grace. As the Global Senior Pastor of Truelight Glory House, he carries a prophetic burden for the nations — a vision to raise leaders who will disciple humanity and take territory for the kingdom of God.</p>
+        <p class="pastor-bio">With decades of ministry experience, Pastor PIU has built TLGH into a spiritual powerhouse — a church that is not merely religious, but truly transformational. He leads with apostolic authority, pastoral warmth, and an uncompromising commitment to biblical truth.</p>
+        <div class="pastor-vision-block">
+          <p>"God has called this church not just to fill pews, but to fill the earth with His glory. We are not a maintenance ministry — we are a movement. A trans-generational force that will not stop until every nation hears the name of Jesus."</p>
+          <cite>— Pastor Ifeanyi Uwakwe (PIU), Global Senior Pastor</cite>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════ SERVICES ═══════════════════════════════════════════ -->
+<section id="services">
+  <div class="container">
+    <div class="services-header fade-in">
+      <span class="section-label">Gather With Us</span>
+      <h2 class="section-title">Service <span>Schedule</span></h2>
+      <div class="gold-line center"></div>
+      <p style="max-width:520px;margin:0 auto;color:rgba(255,255,255,0.5);font-size:0.93rem;">Every gathering is a divine appointment. Come as you are, and encounter the living God.</p>
+    </div>
+    <div class="services-grid">
+      <div class="service-card fade-in">
+        <div class="service-icon"><i class="fas fa-sun"></i></div>
+        <div class="service-name">First Sunday Service</div>
+        <div class="service-time">7:00 AM</div>
+        <div class="service-note">Sunday · Wesley Building</div>
+      </div>
+      <div class="service-card fade-in delay-1">
+        <div class="service-icon"><i class="fas fa-church"></i></div>
+        <div class="service-name">Second Sunday Service</div>
+        <div class="service-time">8:30 AM</div>
+        <div class="service-note">Sunday · Wesley Building</div>
+      </div>
+      <div class="service-card fade-in delay-2">
+        <div class="service-icon"><i class="fas fa-dove"></i></div>
+        <div class="service-name">Third Sunday Service</div>
+        <div class="service-time">10:30 AM</div>
+        <div class="service-note">Sunday · Wesley Building</div>
+      </div>
+      <div class="service-card fade-in delay-3">
+        <div class="service-icon"><i class="fas fa-book-open"></i></div>
+        <div class="service-name">Wednesday Word Feast</div>
+        <div class="service-time">5:00 PM</div>
+        <div class="service-note">Wednesday · Midweek Power</div>
+      </div>
+      <div class="service-card fade-in delay-4">
+        <div class="service-icon"><i class="fas fa-moon"></i></div>
+        <div class="service-name">Friday Night Vigils</div>
+        <div class="service-time">As Announced</div>
+        <div class="service-note">Friday · Night of Power</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════ EVENTS ═════════════════════════════════════════════ -->
+<section id="events">
+  <div class="container">
+    <div class="fade-in" style="margin-bottom:3.5rem;">
+      <span class="section-label">Kingdom Calendar</span>
+      <h2 class="section-title">Major <span>Events</span></h2>
+      <div class="gold-line"></div>
+    </div>
+    <div class="events-grid">
+      <div class="event-card fade-in">
+        <div class="event-card-header"><div class="event-badge">Flagship Event</div><div class="event-title">Jubilee Night / Owerri Apostolic Visitation</div></div>
+        <div class="event-card-body">
+          <p class="event-desc">A night of apostolic impartation and intercession marking the Year of Jubilee. Expect extraordinary manifestations of restoration, freedom, and divine visitation over Owerri and beyond.</p>
+          <div class="event-date"><i class="fas fa-calendar-alt"></i> Date TBA — 2026</div>
+          <div class="event-countdown" id="countdown-jubilee">
+            <div class="countdown-unit"><span class="countdown-num" data-unit="d">--</span><span class="countdown-label">Days</span></div>
+            <div class="countdown-unit"><span class="countdown-num" data-unit="h">--</span><span class="countdown-label">Hours</span></div>
+            <div class="countdown-unit"><span class="countdown-num" data-unit="m">--</span><span class="countdown-label">Mins</span></div>
+            <div class="countdown-unit"><span class="countdown-num" data-unit="s">--</span><span class="countdown-label">Secs</span></div>
+          </div>
+        </div>
+        <div class="event-card-footer"><a href="#" class="btn btn-gold btn-cta-trigger" style="font-size:0.72rem;padding:0.75rem 1.8rem;">Register Now</a></div>
+      </div>
+      <div class="event-card fade-in delay-1">
+        <div class="event-card-header"><div class="event-badge">Annual Convention</div><div class="event-title">World Changers Convention</div></div>
+        <div class="event-card-body">
+          <p class="event-desc">A gathering of kingdom leaders, influencers, and believers committed to changing the world through the power of the Gospel. Featuring teachings, workshops, and prophetic activation.</p>
+          <div class="event-date"><i class="fas fa-calendar-alt"></i> Date TBA — 2026</div>
+          <div class="event-countdown" id="countdown-wcc">
+            <div class="countdown-unit"><span class="countdown-num" data-unit="d">--</span><span class="countdown-label">Days</span></div>
+            <div class="countdown-unit"><span class="countdown-num" data-unit="h">--</span><span class="countdown-label">Hours</span></div>
+            <div class="countdown-unit"><span class="countdown-num" data-unit="m">--</span><span class="countdown-label">Mins</span></div>
+            <div class="countdown-unit"><span class="countdown-num" data-unit="s">--</span><span class="countdown-label">Secs</span></div>
+          </div>
+        </div>
+        <div class="event-card-footer"><a href="#" class="btn btn-gold btn-cta-trigger" style="font-size:0.72rem;padding:0.75rem 1.8rem;">Register Now</a></div>
+      </div>
+      <div class="event-card fade-in delay-2">
+        <div class="event-card-header"><div class="event-badge">Prophetic Night</div><div class="event-title">Evening of Truth</div></div>
+        <div class="event-card-body">
+          <p class="event-desc">An intimate evening of sound doctrine, prophetic declaration, and the unveiling of God's truth for the season. Come hungry — leave transformed.</p>
+          <div class="event-date"><i class="fas fa-calendar-alt"></i> Date TBA — 2026</div>
+          <div class="event-countdown" id="countdown-eot">
+            <div class="countdown-unit"><span class="countdown-num" data-unit="d">--</span><span class="countdown-label">Days</span></div>
+            <div class="countdown-unit"><span class="countdown-num" data-unit="h">--</span><span class="countdown-label">Hours</span></div>
+            <div class="countdown-unit"><span class="countdown-num" data-unit="m">--</span><span class="countdown-label">Mins</span></div>
+            <div class="countdown-unit"><span class="countdown-num" data-unit="s">--</span><span class="countdown-label">Secs</span></div>
+          </div>
+        </div>
+        <div class="event-card-footer"><a href="#" class="btn btn-gold btn-cta-trigger" style="font-size:0.72rem;padding:0.75rem 1.8rem;">Register Now</a></div>
+      </div>
+      <div class="event-card fade-in delay-3">
+        <div class="event-card-header"><div class="event-badge">Family Ministry</div><div class="event-title">Couples' Breakfast Meeting</div></div>
+        <div class="event-card-body">
+          <p class="event-desc">An exclusive gathering for married couples and those preparing for marriage — a morning of fellowship, practical kingdom wisdom, and prophetic prayer over every home.</p>
+          <div class="event-date"><i class="fas fa-calendar-alt"></i> Date TBA — 2026</div>
+          <div class="event-countdown" id="countdown-cbm">
+            <div class="countdown-unit"><span class="countdown-num" data-unit="d">--</span><span class="countdown-label">Days</span></div>
+            <div class="countdown-unit"><span class="countdown-num" data-unit="h">--</span><span class="countdown-label">Hours</span></div>
+            <div class="countdown-unit"><span class="countdown-num" data-unit="m">--</span><span class="countdown-label">Mins</span></div>
+            <div class="countdown-unit"><span class="countdown-num" data-unit="s">--</span><span class="countdown-label">Secs</span></div>
+          </div>
+        </div>
+        <div class="event-card-footer"><a href="#" class="btn btn-gold btn-cta-trigger" style="font-size:0.72rem;padding:0.75rem 1.8rem;">Register Now</a></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════ GALLERY ════════════════════════════════════════════
+     CLICK any photo to open the full-screen lightbox.
+     Replace Unsplash URLs with your actual church photos.
+═══════════════════════════════════════════════════════════════ -->
+<section id="gallery">
+  <div class="container">
+    <div class="gallery-header fade-in">
+      <span class="section-label">His Glory Captured</span>
+      <h2 class="section-title">Church <span>Gallery</span></h2>
+      <div class="gold-line center"></div>
+      <p style="max-width:520px;margin:0 auto 0;color:rgba(255,255,255,0.5);font-size:0.93rem;">
+        Snapshots of God's glory in our midst — in worship, fellowship, and community transformation.
+      </p>
+    </div>
+
+    <!-- Filter Tabs -->
+    <div class="gallery-filter fade-in delay-1">
+      <button class="gallery-filter-btn active" data-filter="all">All Photos</button>
+      <button class="gallery-filter-btn" data-filter="worship">Worship</button>
+      <button class="gallery-filter-btn" data-filter="events">Events</button>
+      <button class="gallery-filter-btn" data-filter="community">Community</button>
+      <button class="gallery-filter-btn" data-filter="youth">Youth</button>
+    </div>
+
+    <!-- Gallery Grid — 4-col masonry-style -->
+    <div class="gallery-grid fade-in delay-2">
+
+      <!-- Row 1 -->
+      <div class="gallery-item wide" data-cat="worship">
+        <img src="images/hero1.png" alt="Sunday Worship Service" loading="lazy" />
+        <div class="gallery-item-overlay">
+          <div class="gallery-item-label">Sunday Worship Service</div>
+          <div class="gallery-item-tag">Worship</div>
+        </div>
+        <div class="gallery-item-zoom"><i class="fas fa-expand-alt"></i></div>
+      </div>
+
+      <div class="gallery-item tall" data-cat="events">
+        <img src="images/t8.png" alt="Jubilee Night Apostolic Visitation" loading="lazy" />
+        <div class="gallery-item-overlay">
+          <div class="gallery-item-label">Jubilee Night</div>
+          <div class="gallery-item-tag">Events</div>
+        </div>
+        <div class="gallery-item-zoom"><i class="fas fa-expand-alt"></i></div>
+      </div>
+
+      <div class="gallery-item" data-cat="worship">
+        <img src="images/t2.png" alt="Choir Ministration" loading="lazy" />
+        <div class="gallery-item-overlay">
+          <div class="gallery-item-label">Choir Ministration</div>
+          <div class="gallery-item-tag">Worship</div>
+        </div>
+        <div class="gallery-item-zoom"><i class="fas fa-expand-alt"></i></div>
+      </div>
+
+      <!-- Row 2 -->
+      <div class="gallery-item" data-cat="worship">
+        <img src="images/t3.png" alt="The Word — Sermon Time" loading="lazy" />
+        <div class="gallery-item-overlay">
+          <div class="gallery-item-label">The Word</div>
+          <div class="gallery-item-tag">Worship</div>
+        </div>
+        <div class="gallery-item-zoom"><i class="fas fa-expand-alt"></i></div>
+      </div>
+
+      <div class="gallery-item wide" data-cat="events">
+        <img src="images/t5.png" alt="World Changers Convention" loading="lazy" />
+        <div class="gallery-item-overlay">
+          <div class="gallery-item-label">World Changers Convention</div>
+          <div class="gallery-item-tag">Events</div>
+        </div>
+        <div class="gallery-item-zoom"><i class="fas fa-expand-alt"></i></div>
+      </div>
+
+      <!-- Row 3 -->
+      <div class="gallery-item tall" data-cat="youth">
+        <img src="images/t4.png" alt="Youth Ministry" loading="lazy" />
+        <div class="gallery-item-overlay">
+          <div class="gallery-item-label">Youth Ministry</div>
+          <div class="gallery-item-tag">Youth</div>
+        </div>
+        <div class="gallery-item-zoom"><i class="fas fa-expand-alt"></i></div>
+      </div>
+
+      <div class="gallery-item" data-cat="community">
+        <img src="images/t7.png" alt="Couples Breakfast Meeting" loading="lazy" />
+        <div class="gallery-item-overlay">
+          <div class="gallery-item-label">Couples Breakfast</div>
+          <div class="gallery-item-tag">Community</div>
+        </div>
+        <div class="gallery-item-zoom"><i class="fas fa-expand-alt"></i></div>
+      </div>
+
+      <div class="gallery-item" data-cat="community">
+        <img src="images/t9.png" alt="Community Outreach" loading="lazy" />
+        <div class="gallery-item-overlay">
+          <div class="gallery-item-label">Community Outreach</div>
+          <div class="gallery-item-tag">Community</div>
+        </div>
+        <div class="gallery-item-zoom"><i class="fas fa-expand-alt"></i></div>
+      </div>
+
+      <div class="gallery-item" data-cat="events">
+        <img src="images/tick1.png" alt="Evening of Truth" loading="lazy" />
+        <div class="gallery-item-overlay">
+          <div class="gallery-item-label">Evening of Truth</div>
+          <div class="gallery-item-tag">Events</div>
+        </div>
+        <div class="gallery-item-zoom"><i class="fas fa-expand-alt"></i></div>
+      </div>
+
+      <!-- Row 4 -->
+      <div class="gallery-item" data-cat="worship">
+        <img src="images/t6.png" alt="Baptism Service" loading="lazy" />
+        <div class="gallery-item-overlay">
+          <div class="gallery-item-label">Baptism Service</div>
+          <div class="gallery-item-tag">Worship</div>
+        </div>
+        <div class="gallery-item-zoom"><i class="fas fa-expand-alt"></i></div>
+      </div>
+
+      <div class="gallery-item wide" data-cat="community">
+        <img src="images/t10.png" alt="Night Vigil" loading="lazy" />
+        <div class="gallery-item-overlay">
+          <div class="gallery-item-label">Night of Power — Vigil</div>
+          <div class="gallery-item-tag">Worship</div>
+        </div>
+        <div class="gallery-item-zoom"><i class="fas fa-expand-alt"></i></div>
+      </div>
+
+      <div class="gallery-item" data-cat="youth">
+        <img src="images/t11.png" alt="Prayer Session" loading="lazy" />
+        <div class="gallery-item-overlay">
+          <div class="gallery-item-label">Prayer Mountain</div>
+          <div class="gallery-item-tag">Youth</div>
+        </div>
+        <div class="gallery-item-zoom"><i class="fas fa-expand-alt"></i></div>
+      </div>
+
+    </div><!-- .gallery-grid -->
+
+    <!-- Gallery CTA -->
+    <div class="gallery-cta-row fade-in">
+      <a href="#" class="btn btn-gold btn-cta-trigger">
+        <i class="fas fa-images"></i> View Full Gallery
+      </a>
+      <a href="#contact" class="btn btn-outline-gold">
+        <i class="fas fa-camera"></i> Submit Your Photos
+      </a>
+      <a href="#media" class="btn btn-outline">
+        <i class="fas fa-video"></i> Watch Video Highlights
+      </a>
+    </div>
+
+  </div>
+</section>
+
+<!-- ══════ MEDIA ══════════════════════════════════════════════ -->
+<section id="media">
+  <div class="container">
+    <div class="media-header fade-in">
+      <span class="section-label">Truelight Media</span>
+      <h2 class="section-title">Word. <span>Worship.</span> Wonder.</h2>
+      <div class="gold-line center"></div>
+    </div>
+    <div class="media-grid">
+      <div class="fade-in">
+        <div class="sermon-video-wrap">
+          <!-- Replace with YouTube live embed iframe when ready -->
+          <div class="video-placeholder" onclick="document.getElementById('uc-modal').classList.add('show');document.body.style.overflow='hidden';" style="cursor:pointer;">
+            <div class="video-play-btn"><i class="fas fa-play"></i></div>
+            <div style="display:flex;align-items:center;gap:0.6rem;margin-top:0.3rem;">
+              <span class="live-dot" style="background:var(--live-red);"></span>
+              <span class="video-label" style="color:var(--live-red);font-weight:700;letter-spacing:0.2em;">LIVE NOW</span>
+            </div>
+            <span class="video-label" style="margin-top:0.2rem;opacity:0.45;">Replace with YouTube live embed</span>
+          </div>
+        </div>
+        <div style="margin-top:1.5rem;">
+          <h3 style="font-family:var(--display);font-size:1.1rem;color:var(--white);margin-bottom:0.4rem;">Latest Message</h3>
+          <p style="font-size:0.83rem;color:rgba(255,255,255,0.42);line-height:1.75;">Replace the video area with a YouTube or Vimeo iframe for live streaming or recorded sermon playback.</p>
+        </div>
+      </div>
+      <div class="media-sidebar fade-in delay-2">
+        <div class="choir-card">
+          <div class="choir-title">The Truelight Choir</div>
+          <p class="choir-text">Our choir is not just a musical unit — it is a prophetic instrument. With precision, passion, and the presence of God, the Truelight Choir carries the sound of heaven into every gathering.</p>
+        </div>
+        <div class="choir-card">
+          <div class="choir-title">Media Department</div>
+          <p class="choir-text">From live production to digital content, the TLGH Media team ensures excellence in every broadcast — reaching souls far beyond the walls of our building.</p>
+        </div>
+        <div class="media-cta">
+          <a href="#" class="btn btn-outline-gold btn-cta-trigger">Watch More Sermons</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════ GIVING ═════════════════════════════════════════════ -->
+<section id="giving">
+  <div class="container">
+    <div class="giving-header fade-in">
+      <span class="section-label">Kingdom Partnership</span>
+      <h2 class="section-title">Give <span>Online</span></h2>
+      <div class="gold-line center"></div>
+      <p style="max-width:460px;margin:0 auto;color:rgba(255,255,255,0.5);font-size:0.93rem;">Your giving is an act of worship and a seed into God's kingdom. Every gift matters.</p>
+    </div>
+    <div class="giving-wrap fade-in delay-1">
+      <div class="giving-secure-badge"><i class="fas fa-lock"></i><span>Secure &amp; Encrypted Giving</span><i class="fas fa-shield-alt"></i></div>
+      <div class="form-card">
+        <div class="form-row">
+          <div class="form-group"><label class="form-label">Full Name</label><input class="form-input" type="text" placeholder="Your full name" /></div>
+          <div class="form-group"><label class="form-label">Email Address</label><input class="form-input" type="email" placeholder="your@email.com" /></div>
+        </div>
+        <div class="form-row">
+          <div class="form-group"><label class="form-label">Amount (NGN)</label><input class="form-input" type="number" placeholder="e.g. 5,000" /></div>
+          <div class="form-group"><label class="form-label">Giving Category</label>
+            <select class="form-select"><option value="">Select category</option><option>Tithe</option><option>Offering</option><option>Partnership</option><option>Jubilee Project Seed</option></select>
+          </div>
+        </div>
+        <div class="form-group"><label class="form-label">Payment Method</label>
+          <select class="form-select"><option value="">Select payment method</option><option>Bank Transfer</option><option>Paystack (Card / USSD)</option><option>Flutterwave</option><option>Cash (In-Church)</option></select>
+        </div>
+        <button class="btn btn-gold form-submit btn-cta-trigger">Proceed to Give &nbsp;<i class="fas fa-arrow-right"></i></button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════ PRAYER ═════════════════════════════════════════════ -->
+<section id="prayer">
+  <div class="container">
+    <div class="prayer-wrap">
+      <div class="fade-in">
+        <span class="section-label">Prayer Ministry</span>
+        <h2 class="section-title">We Pray<br><span>With You</span></h2>
+        <div class="gold-line"></div>
+        <p class="prayer-aside-text">At Truelight Glory House, we believe that prayer is the foundation of all that we do. Our dedicated prayer team stands ready to intercede on your behalf — with faith, with fervour, and with the full authority of the name of Jesus.</p>
+        <p class="prayer-aside-text">No request is too small. No situation is too great. Submit your need, and trust God to move.</p>
+        <div class="prayer-promise">
+          "Is anyone among you in trouble? Let them pray. Is anyone happy? Let them sing songs of praise."
+          <cite>— James 5:13 (NIV)</cite>
+        </div>
+      </div>
+      <div class="fade-in delay-2">
+        <div class="prayer-form-card">
+          <h3 style="font-family:var(--display);font-size:1.1rem;color:var(--white);margin-bottom:1.6rem;letter-spacing:0.04em;">Submit a Prayer Request</h3>
+          <div class="form-row">
+            <div class="form-group"><label class="form-label">Full Name</label><input class="form-input" type="text" placeholder="Your full name" /></div>
+            <div class="form-group"><label class="form-label">Email Address</label><input class="form-input" type="email" placeholder="your@email.com" /></div>
+          </div>
+          <div class="form-group"><label class="form-label">Phone Number (Optional)</label><input class="form-input" type="tel" placeholder="+234 — optional" /></div>
+          <div class="form-group"><label class="form-label">Prayer Category</label>
+            <select class="form-select"><option value="">Select a category</option><option>Healing</option><option>Family</option><option>Breakthrough</option><option>Salvation</option><option>Other</option></select>
+          </div>
+          <div class="form-group"><label class="form-label">Your Prayer Request</label>
+            <textarea class="form-textarea" placeholder="Share your prayer request here. Everything is held in confidence."></textarea>
+          </div>
+          <div class="form-group"><label class="form-checkbox"><input type="checkbox" /><span>I would like a follow-up call from the prayer team</span></label></div>
+          <button class="btn btn-gold form-submit btn-cta-trigger">Submit Prayer Request &nbsp;<i class="fas fa-praying-hands"></i></button>
+          <div class="prayer-confidential"><i class="fas fa-lock"></i><span>Your request is handled confidentially by our prayer team. We honour your trust and uphold every need before God with sincerity and faith.</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════ CONTACT ════════════════════════════════════════════ -->
+<section id="contact">
+  <div class="container">
+    <div class="fade-in" style="margin-bottom:3.5rem;">
+      <span class="section-label">Find Us</span>
+      <h2 class="section-title">Get in <span>Touch</span></h2>
+      <div class="gold-line"></div>
+    </div>
+    <div class="contact-grid">
+      <div class="fade-in">
+        <div class="contact-info-item">
+          <div class="contact-icon"><i class="fas fa-map-marker-alt"></i></div>
+          <div><div class="contact-info-label">Physical Address</div><div class="contact-info-value">Wesley Building, 289 Okigwe Road<br>Adjacent to Access Bank<br>Owerri, Imo State, Nigeria</div></div>
+        </div>
+        <div class="contact-info-item">
+          <div class="contact-icon"><i class="fas fa-phone-alt"></i></div>
+          <div><div class="contact-info-label">Phone</div><div class="contact-info-value"><a href="tel:+2348130456427">+234 813 045 6427</a></div></div>
+        </div>
+        <div class="contact-info-item">
+          <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+          <div><div class="contact-info-label">Email</div><div class="contact-info-value"><a href="mailto:info.truelight9@gmail.com">info.truelight9@gmail.com</a></div></div>
+        </div>
+        <div class="contact-info-item">
+          <div class="contact-icon"><i class="fas fa-clock"></i></div>
+          <div><div class="contact-info-label">Office Hours</div><div class="contact-info-value">Monday – Friday: 9:00 AM – 5:00 PM<br>Saturdays: 10:00 AM – 2:00 PM</div></div>
+        </div>
+      </div>
+      <div class="fade-in delay-2">
+        <div class="map-placeholder">
+          <i class="fas fa-map"></i>
+          <span>Google Map Embed</span>
+          <span style="font-size:0.65rem;opacity:0.5;">289 Okigwe Rd, Owerri, Imo State</span>
+          <span style="font-size:0.58rem;opacity:0.35;">Replace this block with a Google Maps iframe</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════ FOOTER ═════════════════════════════════════════════ -->
+<footer>
+  <div class="container">
+    <div class="footer-inner">
+      <div>
+        <div class="footer-logo-main">TRUELIGHT GLORY HOUSE</div>
+        <div class="footer-logo-sub">Discipling the Nations · Disciplining the Devil</div>
+      </div>
+      <div class="footer-line"></div>
+      <div class="social-links">
+        <a href="#" class="social-link" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+        <a href="#" class="social-link" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+      </div>
+      <div class="footer-line"></div>
+      <div class="footer-credit">Digital Ministry Experience Proposal — <span>Prepared by David AKPAN</span></div>
+      <div style="font-size:0.6rem;color:rgba(255,255,255,0.15);letter-spacing:0.1em;">&copy; 2026 Truelight Glory House. All Rights Reserved.</div>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
